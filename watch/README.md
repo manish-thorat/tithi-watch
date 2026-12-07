@@ -296,11 +296,6 @@ the place.
 
 ### Other words on the screen
 
-**Tithi Pravesha.** The lunar birthday: the moment each year when the Sun
-and Moon return to the same angle (your birth tithi) while the Sun is back
-in the rashi it was in when you were born. The Python app in the parent
-folder calculates it.
-
 **Muhurta.** An auspicious window of time chosen from these readings.
 
 ## Using it
@@ -323,8 +318,7 @@ shown in the device's time zone.
 
 `astro.js` computes Sun and Moon positions with the analytic theories in
 Jean Meeus, *Astronomical Algorithms* (Sun ch. 25, Moon ch. 47) and the
-Lahiri ayanamsa, the same ayanamsa as the Python engine (PyJHora / Swiss
-Ephemeris). Checked against the Swiss Ephemeris for 2000–2040: tithi end
+Lahiri ayanamsa, matching the Swiss Ephemeris `SIDM_LAHIRI` setting. Checked against the Swiss Ephemeris for 2000–2040: tithi end
 times agree within about a minute (usually seconds), nakshatra within half
 a minute, sunrise, sunset, moonrise and moonset within a minute (upper
 limb, standard refraction), and the Lagna within 0.01°.

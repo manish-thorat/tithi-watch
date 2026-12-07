@@ -11,8 +11,8 @@
  *
  * Positions come from the classical analytic theories in Jean Meeus,
  * "Astronomical Algorithms" (Sun: ch. 25, Moon: ch. 47 main terms).
- * Sidereal positions use the Lahiri (Chitrapaksha) ayanamsa, the same
- * ayanamsa the Python engine (PyJHora / Swiss Ephemeris) uses.
+ * Sidereal positions use the Lahiri (Chitrapaksha) ayanamsa, matching the
+ * Swiss Ephemeris SIDM_LAHIRI setting.
  * Checked against the Swiss Ephemeris: tithi and nakshatra boundaries agree
  * to within about a minute, sunrise and sunset to within about a minute.
  *
